@@ -1,0 +1,6 @@
+{
+  "app": "worldtime",
+  "desc": "World clock dashboard with live timezone converter",
+  "tech": "React + Vite + Tailwind CSS",
+  "url": "https://nerct.dev/worldtime/"
+}
